@@ -6,5 +6,9 @@
 ## Setting Arduino
 ### download Arduino from https://www.arduino.cc/en/software choose to correct link based on your system this is just an IDE that connects to robots and it uses C based language for the script.
 ## adjusting ESP 32 on Arduino 
-### to make Arduino identfy 
+### to make Arduino identify the ESP 32 to have to select Tools > Board > Board Manager > then Search for a ESP 32 to press install it is actually a package that allow you to controls the ESP 
+### after that you have to do other step from file > preference > next to additional board Manager URLs: to paste this one https://dl.espressif.com/dl/package_esp32_index.json
+## starting the script 
+### in Arduino it has a simple Example of codes you can select from, in our task we want to make sure the ESP32 is working and since it has a led on it we want from the led to blink in a deferent frequencies to do that from file >  examples > Basic > Blink . That to initiate the code that makes the blinker goes on and off in a deferent frequencies as you write the speed in ms . 
+
    
